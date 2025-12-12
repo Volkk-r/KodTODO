@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ру" class="theme-habits">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskLite — Привычки</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__title">TaskLite</div>
+            <nav class="tabs">
+                <a href="index.html" class="tab">To Do</a>
+                <a href="kanban.html" class="tab">Kanban</a>
+                <a href="habits.html" class="tab active">Привычки</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Трекер привычек</h1>
+
+        <div class="habits-board">
+            <div class="habit">
+                <div class="habit__header">
+                    <div class="habit__color-tag color-health"></div>
+
+                    <div class="habit__info">
+                        <div class="habit__name">Утренняя зарядка</div>
+                        <div class="habit__meta">
+                            <span class="habit__category">Здоровье</span>
+                            <span class="habit__streak">Серия: 3 / 20 дней</span>
+                        </div>
+                    </div>
+
+                    <button class="habit__delete" title="Удалить привычку">×</button>
+                </div>
+
+                <div class="habit__tracker">
+                    <button class="day">Пн</button>
+                    <button class="day done">Вт</button>
+
+                    <button class="day done">Ср</button>
+                    <button class="day">Чт</button>
+                    <button class="day">Пт</button>
+                    <button class="day">Сб</button>
+                    <button class="day">Вс</button>
+                </div>
+            </div>
+        </div>
+        <button class="add-habit">Добавить привычку</button>
+
+        <section class="habit-form hidden">
+            <h2 class="habit-form__title">Новая привычка</h2>
+            <div class="habit-form__row">
+                <input type="text" class="habit-input" placeholder="Название привычки">
+
+
+
+                <select class="habit-select">
+                    <option value="daily">Каждый день</option>
+                    <option value="weekdays">Будни</option>
+                    <option value="custom">Свой график</option>
+                </select>
+                <!-- СВОЙ ГРАФИК (только при custom) -->
+                <div class="habit-custom-days hidden">
+                    <label class="habit-custom-days__title">Выберите дни недели</label>
+                    <div class="habit-custom-days__list">
+                        <button class="weekday-btn" data-day="0">Пн</button>
+                        <button class="weekday-btn" data-day="1">Вт</button>
+                        <button class="weekday-btn" data-day="2">Ср</button>
+                        <button class="weekday-btn" data-day="3">Чт</button>
+                        <button class="weekday-btn" data-day="4">Пт</button>
+                        <button class="weekday-btn" data-day="5">Сб</button>
+                        <button class="weekday-btn" data-day="6">Вс</button>
+                    </div>
+                </div>
+
+
+                <input type="number" min="1" class="habit-input habit-goal" placeholder="Цель (в днях)" />
+            </div>
+
+
+
+            <div class="habit-form__row colors">
+
+                <div class="color-option">
+                    <button class="color-tag color-health active" data-color="color-health"></button>
+                    <span class="color-label">Здоровье и тело</span>
+                </div>
+
+                <div class="color-option">
+                    <button class="color-tag color-study" data-color="color-study"></button>
+                    <span class="color-label">Учёба и развитие</span>
+                </div>
+
+                <div class="color-option">
+                    <button class="color-tag color-emotion" data-color="color-emotion"></button>
+                    <span class="color-label">Эмоциональное состояние</span>
+                </div>
+
+                <div class="color-option">
+                    <button class="color-tag color-home" data-color="color-home"></button>
+                    <span class="color-label">Дом и быт</span>
+                </div>
+
+                <div class="color-option">
+                    <button class="color-tag color-work" data-color="color-work"></button>
+                    <span class="color-label">Работа и финансы</span>
+                </div>
+
+                <div class="color-option">
+                    <button class="color-tag color-social" data-color="color-social"></button>
+                    <span class="color-label">Социальные привычки</span>
+                </div>
+
+            </div>
+
+
+            <div class="habit-form__row">
+                <button type="button" class="habit-add-btn">Сохранить привычку</button>
+                <button type="button" class="habit-cancel-btn">Отмена</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="habits.js"></script>
+</body>
+
+</html>

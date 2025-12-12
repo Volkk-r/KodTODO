@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" class="theme-kanban">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TaskLite — Kanban</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__title">TaskLite</div>
+      <nav class="tabs">
+        <a href="index.html" class="tab">To Do</a>
+        <a href="kanban.html" class="tab active">Kanban</a>
+        <a href="habits.html" class="tab">Привычки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Доска задач</h1>
+
+    <div class="board">
+
+      <!-- To Do -->
+      <div class="column" data-status="todo">
+        <div class="column__header">
+          <h2>To Do</h2>
+          <span class="column__count">2</span>
+        </div>
+
+        <div class="task-list">
+          <article class="task kanban" draggable="true">
+            <h3 class="task__title">Прочитать документацию</h3>
+            <p class="task__desc">
+              Разобраться с методами drag&drop API и локальным сохранением.
+            </p>
+            <div class="task__footer">
+              <span class="task__label high">Высокий приоритет</span>
+              <time class="task__date">до 12.11</time>
+            </div>
+          </article>
+
+          <article class="task kanban" draggable="true">
+            <h3 class="task__title">Сверстать главную страницу</h3>
+            <p class="task__desc">
+              Создать адаптивную сетку и добавить стили для хедера и кнопок.
+            </p>
+            <div class="task__footer">
+              <span class="task__label medium">Средний приоритет</span>
+              <time class="task__date">до 15.11</time>
+            </div>
+          </article>
+        </div>
+
+        <button class="add-task">+ Добавить задачу</button>
+      </div>
+
+      <!-- In Progress -->
+      <div class="column" data-status="in-progress">
+        <div class="column__header">
+          <h2>In Progress</h2>
+          <span class="column__count">1</span>
+        </div>
+
+        <div class="task-list">
+          <article class="task kanban" draggable="true">
+            <h3 class="task__title">Настроить стили</h3>
+            <p class="task__desc">
+              Согласовать цветовую схему и тени, привести отступы к системе 8px.
+            </p>
+            <div class="task__footer">
+              <span class="task__label low">Низкий приоритет</span>
+              <time class="task__date">до 10.11</time>
+            </div>
+          </article>
+        </div>
+
+        <button class="add-task">+ Добавить задачу</button>
+      </div>
+
+      <!-- Done -->
+      <div class="column" data-status="done">
+        <div class="column__header">
+          <h2>Done</h2>
+          <span class="column__count">1</span>
+        </div>
+
+        <div class="task-list">
+          <article class="task kanban" draggable="true">
+            <h3 class="task__title">Создать проект</h3>
+            <p class="task__desc">
+              Инициализация репозитория, настройка окружения и базовых стилей.
+            </p>
+            <div class="task__footer">
+              <span class="task__label medium">Средний приоритет</span>
+              <time class="task__date">до 08.11</time>
+            </div>
+          </article>
+        </div>
+
+        <button class="add-task">+ Добавить задачу</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="kanban.js"></script>
+</body>
+</html>
